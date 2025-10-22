@@ -23,7 +23,6 @@ class Solution:
                 total = nums[i] + nums[left] + nums[right]
                 #print(total)
                 if total == target:
-                    #print("Hi")
                     return total
                 elif abs(total - target) < abs(closestSum - target):
                     closestSum = total
